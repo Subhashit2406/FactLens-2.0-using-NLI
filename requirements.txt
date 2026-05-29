@@ -1,0 +1,30 @@
+# ─── Core NLP ────────────────────────────────────────────────────
+spacy>=3.7.0
+# Install transformer model separately:
+#   python -m spacy download en_core_web_trf
+
+# ─── PDF Extraction ───────────────────────────────────────────────
+docling>=2.0.0
+
+# ─── Embeddings & Retrieval ───────────────────────────────────────
+sentence-transformers>=3.0.0
+faiss-cpu>=1.8.0          # swap for faiss-gpu if needed
+
+# ─── NLI / Evaluation ────────────────────────────────────────────
+torch>=2.2.0
+transformers>=4.40.0
+bert-score>=0.3.13
+
+# ─── Data / Storage ───────────────────────────────────────────────
+numpy>=1.26.0
+nltk>=3.8.0
+tqdm>=4.66.0
+requests>=2.31.0
+
+# ─── Frontend ─────────────────────────────────────────────────────
+streamlit>=1.35.0
+plotly>=5.22.0
+
+# ─── Testing ──────────────────────────────────────────────────────
+pytest>=8.0.0
+pytest-cov>=5.0.0
